@@ -1,0 +1,34 @@
+{
+  "name": "backend",
+  "author": "Alvaro Riquelme, Paulina González, Dante Vásquez",
+  "version": "0.0.1",
+  "description": "Backen CornerCofeeShop",
+  "main": "index.js",
+  "license": "MIT",
+  "eslintConfig": {
+    "extends": [
+      "./node_modules/standard/eslintrc.json"
+    ]
+  },
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^25.1.0",
+    "nodemon": "^1.0.2",
+    "standard": "^17.1.2"
+  },
+  "dependencies": {
+    "backend": "file:",
+    "Backend": "file:",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.3",
+    "supertest": "^7.0.0"
+  }
+}

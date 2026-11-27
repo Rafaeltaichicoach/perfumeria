@@ -1,0 +1,232 @@
+:root {
+  --perfume-ink: #442b3b;
+  --perfume-plum: #71465d;
+  --perfume-cream: #fffaf6;
+  --perfume-blush: #f4e3df;
+}
+
+.perfumeria-navbar {
+  background-color: var(--perfume-ink);
+  padding: 0.75rem 1rem;
+  color: #fff;
+}
+
+.perfumeria-navbar .navbar-brand,
+.perfumeria-navbar .nav-link,
+.perfumeria-navbar .navbar-toggler {
+  color: #fff;
+}
+
+.perfumeria-navbar .nav-link:hover,
+.perfumeria-navbar .nav-link.active {
+  color: #f4cbd0;
+}
+
+.perfumeria-navbar .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.footer {
+  margin-top: auto;
+  background-color: var(--perfume-ink);
+}
+
+.footer a:hover {
+  color: #f4cbd0 !important;
+}
+
+#Hero-Section {
+  display: flex;
+  min-height: min(72vh, 720px);
+  align-items: center;
+  background: linear-gradient(115deg, var(--perfume-blush), var(--perfume-cream) 58%, #e8c8c2);
+  padding: 2rem max(1.5rem, 8vw);
+}
+
+.containerHome {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.title-perfume {
+  color: var(--perfume-ink);
+}
+
+.title-perfume span {
+  color: var(--perfume-plum);
+}
+
+.quote-perfume {
+  color: var(--perfume-ink);
+  font-size: 1.2rem;
+}
+
+.btn-perfume,
+.btn-outline-perfume {
+  border-radius: 0.5rem;
+  padding: 0.65rem 1rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-perfume {
+  border-color: var(--perfume-plum);
+  background-color: var(--perfume-plum);
+  color: #fff;
+}
+
+.btn-perfume:hover,
+.btn-perfume:focus {
+  border-color: var(--perfume-ink);
+  background-color: var(--perfume-ink);
+  color: #fff;
+}
+
+.btn-outline-perfume {
+  border: 1px solid var(--perfume-plum);
+  background-color: transparent;
+  color: var(--perfume-plum);
+}
+
+.btn-outline-perfume:hover,
+.btn-outline-perfume:focus {
+  background-color: var(--perfume-plum);
+  color: #fff;
+}
+
+.perfume-catalog-title {
+  color: var(--perfume-ink);
+}
+
+.perfume-search {
+  max-width: 640px;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: left;
+}
+
+.perfume-search .form-label {
+  color: var(--perfume-ink);
+  font-weight: 600;
+}
+
+.perfume-card {
+  overflow: hidden;
+  border: 1px solid #e8d4d0;
+  border-radius: 0.75rem;
+  background-color: #fff;
+  box-shadow: 0 0.25rem 0.8rem rgba(68, 43, 59, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.perfume-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(68, 43, 59, 0.15);
+}
+
+.perfume-card .perfume-photo {
+  height: 220px;
+  object-fit: cover;
+  background-color: var(--perfume-blush);
+}
+
+.perfume-card .card-title {
+  color: var(--perfume-ink);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.perfume-card .card-text {
+  color: var(--perfume-plum);
+}
+
+.perfume-card-footer {
+  display: flex;
+  gap: 0.5rem;
+  border-top: 0;
+  background-color: transparent;
+}
+
+.perfume-card-footer .btn {
+  flex: 1;
+  padding: 0.5rem;
+}
+
+.perfume-detail-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  max-width: 960px;
+  overflow: hidden;
+  border: 1px solid #e8d4d0;
+  border-radius: 0.75rem;
+  background-color: #fff;
+  box-shadow: 0 0.5rem 1.5rem rgba(68, 43, 59, 0.12);
+}
+
+.perfume-detail-image {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+  background-color: var(--perfume-blush);
+}
+
+.perfume-detail-card .card-body {
+  justify-content: center;
+  gap: 1rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.perfume-detail-card .card-title {
+  color: var(--perfume-ink);
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.perfume-detail-price {
+  color: var(--perfume-plum);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.whatsapp-button {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1050;
+  border: 0;
+  border-radius: 999px;
+  background-color: #25d366;
+  color: #fff;
+  padding: 0.75rem 1.25rem;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp-button:hover,
+.whatsapp-button:focus {
+  background-color: #1da851;
+  color: #fff;
+}
+
+@media (max-width: 767.98px) {
+  #Hero-Section {
+    min-height: 60vh;
+    padding: 1.5rem;
+  }
+
+  .perfume-detail-card {
+    grid-template-columns: 1fr;
+  }
+
+  .perfume-detail-image {
+    height: 280px;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .perfume-card-footer {
+    flex-direction: column;
+  }
+}
